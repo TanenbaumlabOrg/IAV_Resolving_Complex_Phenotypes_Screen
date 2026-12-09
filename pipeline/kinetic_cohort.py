@@ -31,8 +31,8 @@ from sklearn.preprocessing import RobustScaler
 ROOT = Path(r".")
 HERE = ROOT / "pipeline"
 ENGINE_PATH = HERE / "kinetic_metric_engine.py"
-ROUTE_SOURCE = ROOT / "intermediate/kinetic_classes/kinetic_only_k7_success_cells_with_routes.csv"
-SUMMARY_SCRIPT = ROOT / "class_initial_fit.py"
+ROUTE_SOURCE = ROOT / "intermediate/kinetic_classes/Kinetic_Only/kinetic_only_k7_success_cells_with_routes.csv"
+SUMMARY_SCRIPT = HERE / "class_initial_fit.py"
 MODEL_PATH = ROOT / "Phenotype_predict_scripts/mdl_rf_export_selfnorm_3feature_psi.joblib"
 H5_PATH = ROOT / "data/screen_analysis_export_final.h5"
 OUT = ROOT / (

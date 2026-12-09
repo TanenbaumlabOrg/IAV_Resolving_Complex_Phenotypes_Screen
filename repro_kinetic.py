@@ -279,7 +279,7 @@ def _build_frozen_cohort(run) -> tuple[Path, dict[str, object]]:
     )
     builder.ROUTE_SOURCE = (
         run.work
-        / "intermediate/kinetic_classes/"
+        / "intermediate/kinetic_classes/Kinetic_Only/"
         "kinetic_only_k7_success_cells_with_routes.csv"
     )
     builder.MODEL_PATH = (

@@ -22,7 +22,7 @@ import pandas as pd
 
 ROOT = Path(r".")
 ACCEPTED_SCRIPT = (
-    ROOT / "artifacts" / "figure_3" / "pipeline"
+    ROOT / "pipeline"
     / "figure3_probability_effect_relationship_scatters_ntwt_rf.py"
 )
 LOCKED_INFECTION_WELLS = (

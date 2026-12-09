@@ -30,7 +30,10 @@ CODE = "pipeline"
 def successful_cells(run):
     m = run.load("class_initial_fit.py")
     cells, counts = m.prepare_success_cells(m.load_summary())
-    run.save_table(cells, "intermediate/kinetic_classes/kinetic_only_success_cells_input.csv")
+    run.save_table(
+        cells,
+        "intermediate/kinetic_classes/Kinetic_Only/kinetic_only_success_cells_input.csv",
+    )
     old = run.load("class_initial_assignments.py")
     old.recompute_k7_routes()
     return pd.read_csv(old.OUT_DIR / "kinetic_only_k7_success_cells_with_routes.csv")
@@ -101,7 +104,10 @@ def curate(run):
     fresh = m.METH / "curated6_success_cells_exportp075_oldroute1_removed.csv"
     # Store the curated six-class cohort used by every downstream class panel.
     run.save_table(cells, f"{CURATED}/tables/{fresh.name}")
-    original = pd.read_csv(run.work / "intermediate/kinetic_classes/kinetic_only_k7_success_cells_with_routes.csv")
+    original = pd.read_csv(
+        run.work
+        / "intermediate/kinetic_classes/Kinetic_Only/kinetic_only_k7_success_cells_with_routes.csv"
+    )
     exclude = {"NT", "WT", "3XWT", "NP", "BAFA", "BAFA+NP", "BAFA+NT"}
     keys = ["NT", "WT", "3XWT", "NP"] + sorted(set(original.condition_label.str.upper()) - exclude)
     counts = pd.crosstab(cells.condition_label.str.upper(), cells.curated6_route_number).reindex(index=keys, columns=range(1, 7), fill_value=0)

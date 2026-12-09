@@ -7,7 +7,7 @@ import pandas as pd
 ROOT=Path(r'.')
 BASE=ROOT/'artifacts'/'figure_5'/'class_analysis'
 FIG=BASE/'figures'/'.'; METH=BASE/'tables'/'.'
-BUILD=BASE/'pipeline'/'.'/'class_model.py'
+BUILD=ROOT/'pipeline'/'class_model.py'
 spec=importlib.util.spec_from_file_location('curated_build', BUILD)
 b=importlib.util.module_from_spec(spec); spec.loader.exec_module(b)
 INK=b.INK; MUTED=b.MUTED; PALE=b.PALE

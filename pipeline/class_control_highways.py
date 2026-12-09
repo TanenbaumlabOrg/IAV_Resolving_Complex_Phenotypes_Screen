@@ -20,7 +20,7 @@ if LOCAL_INPUT.exists():
     FIGURE_DIR = HERE
     METHODS_DIR = HERE / "parallel_highways_methods"
 else:
-    PRODUCTION_DIR = next(parent for parent in HERE.parents if parent.name == "artifacts")
+    PRODUCTION_DIR = Path(".") / "artifacts"
     INPUT = (
         PRODUCTION_DIR
         / "figure_5"
@@ -29,8 +29,8 @@ else:
        
         / "curated6_success_cells_exportp075_oldroute1_removed.csv"
     )
-    FIGURE_DIR = HERE.parents[1] / "figures" / "supplementary"
-    METHODS_DIR = HERE.parents[1] / "tables" / "supplementary" / "Parallel_highways"
+    FIGURE_DIR = PRODUCTION_DIR / "figure_5" / "figures" / "supplementary"
+    METHODS_DIR = PRODUCTION_DIR / "figure_5" / "tables" / "supplementary" / "Parallel_highways"
 
 STEM = "class_control_highways"
 INK = "#111827"
