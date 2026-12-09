@@ -6,9 +6,14 @@ reported supplementary tables are distributed separately in the
 `Screen_Data` folder. Manuscript documents, assembled figure PDFs, microscopy
 images, exploratory analyses and superseded analysis versions are not included.
 
+The corresponding data deposit is available from
+[BioStudies BioImages (S-BIAD4542)](https://www.ebi.ac.uk/biostudies/bioimages/studies/S-BIAD4542?key=e0fa9f5b-25fc-49ab-8d34-5b2c3c698096).
+
 ## 1. Download the data
 
-Download and unpack the separate data deposit. Its top-level layout must be:
+Download the data from
+[BioStudies BioImages (S-BIAD4542)](https://www.ebi.ac.uk/biostudies/bioimages/studies/S-BIAD4542?key=e0fa9f5b-25fc-49ab-8d34-5b2c3c698096)
+and unpack it. Its top-level layout must be:
 
 ```text
 Screen_Data/
